@@ -42,4 +42,3 @@
 资源链接中的所有网站中的资源均由网站管理员负责，与本站无关。
 
 如有疑问或建议，请联系：miyuanshou19@outlook.com
-[点击发送邮件](mailto:miyuanshou19@outlook.com)
